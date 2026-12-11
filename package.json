@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@containerbase/oxlint-plugin": "1.1.0",
-    "@containerbase/semantic-release-pnpm": "1.4.4",
+    "@containerbase/semantic-release-pnpm": "1.4.5",
     "@tsconfig/node22": "22.0.7",
     "@tsconfig/strictest": "2.0.9",
     "@types/istanbul-lib-report": "3.0.3",
