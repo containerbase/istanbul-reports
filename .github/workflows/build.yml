@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@9ccf03b4039f815850241e07d1617c85a5e3a1c2 # v5.6.9
+        uses: containerbase/internal-tools/setup@a17a345c60e81f9e2f322ef99ddf51e1eb9eebf9 # v5.6.11
         with:
           save-cache: true
 
@@ -33,7 +33,7 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@9ccf03b4039f815850241e07d1617c85a5e3a1c2 # v5.6.9
+        uses: containerbase/internal-tools/setup@a17a345c60e81f9e2f322ef99ddf51e1eb9eebf9 # v5.6.11
 
       - name: build
         run: pnpm build
@@ -64,7 +64,7 @@ jobs:
           filter: blob:none # we don't need all blobs
 
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@9ccf03b4039f815850241e07d1617c85a5e3a1c2 # v5.6.9
+        uses: containerbase/internal-tools/setup@a17a345c60e81f9e2f322ef99ddf51e1eb9eebf9 # v5.6.11
         with:
           checkout: false
 
