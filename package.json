@@ -58,7 +58,7 @@
     "oxlint-tsgolint": "7.1.2000",
     "semantic-release": "25.0.9",
     "typescript": "6.0.3",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "engines": {
     "node": "^22.11.0 || >=24.0.0",
